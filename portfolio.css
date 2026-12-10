@@ -1,5 +1,4 @@
 
-/* ORIGINAL CSS */
 * {
     margin: 0;
     padding: 0;
@@ -11,47 +10,8 @@ body {
     font-family: Arial, sans-serif;
     background-color: #ffffff;
     color: #29233b;
-    padding-left: 200px;
 }
 
-/* SIDEBAR */
-.sidebar {
-    width: 200px;
-    height: 100vh;
-    background-color: #48246b;
-    position: fixed;
-    top: 0;
-    left: 0;
-    padding: 30px 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 25px;
-    z-index: 1000;
-}
-
-.sidebar h2 {
-    color: white;
-    font-size: 24px;
-    margin-bottom: 20px;
-}
-
-.sidebar nav {
-    display: flex;
-    flex-direction: column;
-    gap: 25px;
-}
-
-.sidebar a {
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.sidebar a:hover {
-    color: #e0baff;
-}
-
-/* HEADER */
 header {
     background-color: #48246b;
     color: white;
@@ -66,20 +26,18 @@ header {
     font-style: italic;
 }
 
-header nav a {
+nav a {
     color: white;
     text-decoration: none;
-    margin-left: 30px;
+    margin-left : 30px;
     font-weight: bold;
 }
 
-header nav a:hover {
+nav a:hover {
     color: #e0baff;
 }
-
-/* HOME */
 .home {
-    min-height: 500px;
+    min-height : 500px;
     background-color: #f0e3ff;
     display: flex;
     align-items: center;
@@ -90,7 +48,7 @@ header nav a:hover {
 
 .home-content h1 {
     font-size: 48px;
-    margin-bottom: 15px;
+    margin-bottom : 15px;
 }
 
 .home-content span {
@@ -100,14 +58,13 @@ header nav a:hover {
 .home-content h3 {
     font-size: 20px;
     font-weight: normal;
-    margin-bottom: 25px;
+    margin-bottom : 25px;
     line-height: 1.5;
 }
-
 .home-image img {
     display: block;
-    width: 280px;
-    height: 340px;
+    width : 280px;
+    height : 340px;
     object-fit: cover;
     object-position: center;
     border-radius: 24px;
@@ -117,7 +74,7 @@ header nav a:hover {
     box-shadow: 0 12px 30px rgba(72, 36, 107, 0.18);
 }
 
-/* BUTTON */
+
 .btn {
     display: inline-block;
     background-color: #54247e;
@@ -132,14 +89,13 @@ header nav a:hover {
     background-color: #8751b3;
 }
 
-/* ABOUT */
 .about {
     padding: 60px 14%;
     text-align: center;
 }
 
 .about-content {
-    max-width: 750px;
+    max-width : 750px;
     margin: auto;
 }
 
@@ -147,15 +103,16 @@ header nav a:hover {
 .skills h2,
 .contact h2 {
     font-size: 32px;
-    margin-bottom: 20px;
+    margin-bottom : 20px;
     text-align: center;
 }
 
-.about-content h2::after {
+.about-content h2::after,
+.skills h2::after {
     content: "";
     display: block;
-    width: 100px;
-    height: 4px;
+    width : 100px;
+    height : 4px;
     background-color: #68369a;
     margin: 10px auto;
 }
@@ -165,43 +122,24 @@ header nav a:hover {
     line-height: 1.7;
 }
 
-/* SKILLS - MATCHING YOUR SCREENSHOT */
 .skills {
-    padding: 60px 4% 55px;
+    padding: 35px 10% 55px;
     text-align: center;
-    background-color: #ffffff;
-}
-
-.skills h2 {
-    font-size: 32px;
-    margin-bottom: 35px;
-    text-align: center;
-    color: #29233b;
-}
-
-.skills h2::after {
-    content: "";
-    display: block;
-    width: 110px;
-    height: 4px;
-    background-color: #68369a;
-    margin: 10px auto;
 }
 
 .skill-container {
     display: flex;
     justify-content: center;
-    align-items: center;
-    gap: 28px;
+    gap: 25px;
     flex-wrap: wrap;
 }
 
 .skill-box {
     background-color: #ead9ff;
     color: #49216e;
-    padding: 18px 38px;
+    padding: 18px 35px;
     border-radius: 30px;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: bold;
     transition: 0.3s;
 }
@@ -211,7 +149,6 @@ header nav a:hover {
     transform: translateY(-5px);
 }
 
-/* CONTACT */
 .contact {
     background-color: #48246b;
     color: white;
@@ -221,9 +158,8 @@ header nav a:hover {
 
 .contact p {
     font-size: 18px;
-    margin-bottom: 25px;
+    margin-bottom : 25px;
 }
-
 .contact p a {
     color: #e0baff;
     text-decoration: none;
@@ -233,7 +169,6 @@ header nav a:hover {
     text-decoration: underline;
 }
 
-/* FOOTER */
 footer {
     background-color: #35194f;
     color: white;
@@ -241,33 +176,14 @@ footer {
     padding: 18px;
 }
 
-/* RESPONSIVE DESIGN */
 @media (max-width: 768px) {
-
-    body {
-        padding-left: 0;
-    }
-
-    .sidebar {
-        position: relative;
-        width: 100%;
-        height: auto;
-        padding: 20px;
-    }
-
-    .sidebar nav {
-        flex-direction: row;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 20px;
-    }
 
     header {
         flex-direction: column;
         gap: 20px;
     }
 
-    header nav a {
+    nav a {
         margin: 0 8px;
         font-size: 14px;
     }
@@ -284,8 +200,8 @@ footer {
     }
 
     .home-image img {
-        width: 220px;
-        height: 260px;
+        width : 220px;
+        height : 260px;
     }
 
     .about {
@@ -294,10 +210,5 @@ footer {
 
     .skill-container {
         gap: 15px;
-    }
-
-    .skill-box {
-        font-size: 16px;
-        padding: 15px 25px;
     }
 }
